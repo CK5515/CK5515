@@ -9,9 +9,7 @@
 ,-'-'   `-=_,-'-'   `-=_,-'-'   `-=_,-'-'   `-=_,-'-'   `-=_,-'-'   `-=_,-'-'   `-=_,-'-'   `-=_,-'-'   `-=_,-'-'   `-=_,
 ~~~
 
-- I’m currently working on interpretable AI @ [SWAEV Genomics](https://swaev.com)
-
-- Also currently learning **IP Strategy, ML mathematics and Financial Planning**
+- I am currently learning **IP Strategy, ML mathematics and Financial Planning**
 
 - Under Micro1 expert contract
 
